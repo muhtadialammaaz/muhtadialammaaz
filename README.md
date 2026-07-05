@@ -1,16 +1,95 @@
-## Hi there 👋
+# Hi there 👋, I'm Maaz
 
-<!--
-**muhtadialammaaz/muhtadialammaaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+🚀 Python Developer | AI & Web Development Enthusiast
+</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+Building real-world projects • Learning every day • Future Hackathon Winner 🏆
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 About Me
+
+- 🔭 Currently building Python projects
+- 🌱 Learning Python, Git, JavaScript & AI
+- 🎯 Goal: Win National & International Hackathons
+- 💡 Passionate about solving real-world problems with technology
+- ⚡ Fun fact: I enjoy gaming and exploring new technologies.
+
+---
+
+## 🛠️ Tech Stack
+
+### Programming Languages
+- Python
+- JavaScript (Learning)
+- HTML
+- CSS
+
+### Tools
+- Git
+- GitHub
+- VS Code
+
+### Currently Learning
+- Flask
+- APIs
+- SQL
+- AI Development
+
+---
+
+## 📌 Current Goals
+
+- ✅ Build 15+ Professional GitHub Repositories
+- ✅ 300+ Meaningful Git Commits
+- ✅ Participate in Hackathons
+- ✅ Learn Full Stack Development
+- ✅ Learn Artificial Intelligence
+
+---
+
+## 🚀 Featured Projects
+
+Coming Soon...
+
+- 🧮 Python Calculator
+- 🔐 Password Generator
+- 🌦️ Weather App
+- 🌐 Portfolio Website
+- 📂 File Organizer
+- 🤖 AI Projects
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=muhtadialammaaz&show_icons=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=muhtadialammaaz&layout=compact)
+
+---
+
+## 🔥 GitHub Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=muhtadialammaaz)
+
+---
+
+## 🌍 Connect with Me
+
+- GitHub: https://github.com/muhtadialammaaz
+
+*(Add LinkedIn, Facebook or Portfolio later.)*
+
+---
+
+## 💬 Favorite Quote
+
+> "The best way to predict the future is to build it."
+
+---
+
+⭐ Thanks for visiting my profile!
